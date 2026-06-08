@@ -1,4 +1,4 @@
-#Listas
+# Listas
 Las listas permiten almacenar objetos mediante un orden definido, siendo capaz de almacenar duplicados y añadir, modificar y eliminar sus elementos (estructura de dato mutable).
 
 Ejemplo:
@@ -10,7 +10,7 @@ Imprime: 1
 print(lista_numeros[4]) #Se utiliza principalmente para obtener un elemento especifico de la lista.
 Imprime: 5
 ```
-##Troceado de listas
+## Troceado de listas
 El troceado de listas es una forma de extraer una parte de ella para crear una nueva lista reducida. Conocido como slicing.
 
 La formula del troceado es:
@@ -33,7 +33,7 @@ El paso representa la distancia entre la extraccion de elementos:
 lista_numeros[::2] #La distancia entre elementos es de 2, imprimiendo 1, 3, 5, 7 y 9
 lista_numeros[::5] #La distancia entre elementos es de 5, imprimiendo 1 y 6
 ```
-##Metodos de listas
+## Metodos de listas
 Existen muchos metodos para manipular listas.
 
 La formula de los metodos es: `nombre_lista.metodo()`
